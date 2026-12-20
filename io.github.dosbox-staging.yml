@@ -126,8 +126,8 @@ modules:
     sources:
       - type: archive
         url: 
-          https://altushost-bul.dl.sourceforge.net/project/asio/asio/1.38.2%20%28Stable%29/asio-1.38.2.tar.gz
-        sha256: 4893ad026013d1f64bf111c606e6abd857bb953823a4744e449969f1063fd9ce
+          https://altushost-bul.dl.sourceforge.net/project/asio/asio/1.40.0%20%28Stable%29/asio-1.40.0.tar.gz
+        sha256: dd93cb67adcf577f67685274a81d0dc5ed18a9c2b13acea6d0c44632a595f346
         x-checker-data:
           type: anitya
           project-id: 117
